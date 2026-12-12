@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="55%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="88" y1="136" x2="424" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- 16:9 çerçeve -->
+  <rect x="64" y="138" width="384" height="216" rx="28" fill="url(#frame)" stroke="#fecaca" stroke-width="6"/>
+  <!-- İç manzara / kamera kadrajı -->
+  <rect x="86" y="160" width="340" height="172" rx="16" fill="#0f172a"/>
+  <circle cx="154" cy="212" r="22" fill="#f59e0b"/>
+  <path d="M98 318 L184 234 L250 292 L314 218 L414 318 Z" fill="#334155"/>
+  <path d="M236 318 L314 218 L414 318 Z" fill="#475569"/>
+  <!-- Köşe kadraj işaretleri -->
+  <path d="M104 196 V176 H124" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M408 196 V176 H388" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 296 V316 H124" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M408 296 V316 H388" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Alt 16:9 rozeti -->
+  <rect x="176" y="384" width="160" height="44" rx="22" fill="#ffffff"/>
+  <text x="256" y="414" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="800" font-size="24" fill="#991b1b">1920×1080</text>
+</svg>
